@@ -1,8 +1,8 @@
 # 🧾 Open Source Audit Report – Mozilla Firefox
 
 ## 👤 Student Details
-- **Name:** Shaurya Tyagi
-- **Roll Number:** 24BCE10339
+- **Name:** Amar Dixit
+- **Roll Number:** 24BAS10093
 
 ---
 
